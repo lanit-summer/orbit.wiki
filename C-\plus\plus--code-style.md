@@ -50,4 +50,3 @@ for (i = 0; i < dimension; i++)
         Foo(int x, int y, int z) : coordX(x), coordY(y), coordZ(z)
         {}
     }</pre></code>
-23. 
