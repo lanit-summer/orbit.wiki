@@ -24,7 +24,7 @@ for (i = 0; i < dimension; i++)
 15. Отделяйте пробелами скобки от операторов `for`, `if` и т.д.  
 16. Обрамляйте фигурными скобками тело `if`, `for` и т.д. даже для одиночных инструкций.
 Пример правильного написания по пунктам 11-16:
-<code><pre>for (int i = 0; i < dimension; ++i)
+<pre><code>for (int i = 0; i < dimension; ++i)
     {
         std::cout << function(i, dimension);
     }</code></pre>
