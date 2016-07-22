@@ -10,3 +10,6 @@ Documentation and examples - http://threejs.org/
 6. Particles
 
 Продолжение следует...
+
+### different
+* [Updates at runtime](https://github.com/mrdoob/three.js/wiki/Updates)
